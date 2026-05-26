@@ -1,6 +1,7 @@
 # Fly Fairly Frontend
 
 This is the React + Vite frontend for the Fly Fairly airport search engine.
+![alt text](public/image.png)
 
 ## Prerequisites
 - Node.js (v20+)
